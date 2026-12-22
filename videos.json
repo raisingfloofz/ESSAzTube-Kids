@@ -3,19 +3,19 @@
     {
       "name": "CookieSwirlC",
       "handle": "CookieSwirlC",
-      "avatar": "",
+      "avatar": "creators/CookieSwirlC.jpg",
       "featured": true
     },
     {
       "name": "Toy Genie Surprises",
       "handle": "ToyGenieSurprises",
-      "avatar": "",
+      "avatar": "creators/ToyGenieSurprises.jpg",
       "featured": true
     },
     {
       "name": "Fizzy Toy Show",
       "handle": "TheFizzyShow",
-      "avatar": "",
+      "avatar": "creators/FizzyToyShow.jpg",
       "featured": true
     }
   ],
@@ -23,7 +23,6 @@
     {
       "id": "jnWBzRBx2t4",
       "handle": "CookieSwirlC",
-      "title": "CookieSwirlC \u2014 Favorite 1",
       "thumbnail": "https://i.ytimg.com/vi/jnWBzRBx2t4/hqdefault.jpg",
       "videoType": "full",
       "published": ""
@@ -31,7 +30,6 @@
     {
       "id": "42tFqYI6iVw",
       "handle": "CookieSwirlC",
-      "title": "CookieSwirlC \u2014 Favorite 2",
       "thumbnail": "https://i.ytimg.com/vi/42tFqYI6iVw/hqdefault.jpg",
       "videoType": "full",
       "published": ""
@@ -39,7 +37,6 @@
     {
       "id": "ZRccG4ITvh0",
       "handle": "CookieSwirlC",
-      "title": "CookieSwirlC \u2014 Favorite 3",
       "thumbnail": "https://i.ytimg.com/vi/ZRccG4ITvh0/hqdefault.jpg",
       "videoType": "full",
       "published": ""
@@ -47,7 +44,6 @@
     {
       "id": "TnF8CYZ7RMA",
       "handle": "ToyGenieSurprises",
-      "title": "Toy Genie Surprises \u2014 Favorite 1",
       "thumbnail": "https://i.ytimg.com/vi/TnF8CYZ7RMA/hqdefault.jpg",
       "videoType": "full",
       "published": ""
@@ -55,7 +51,6 @@
     {
       "id": "4HEH5aHGhQU",
       "handle": "ToyGenieSurprises",
-      "title": "Toy Genie Surprises \u2014 Favorite 2",
       "thumbnail": "https://i.ytimg.com/vi/4HEH5aHGhQU/hqdefault.jpg",
       "videoType": "full",
       "published": ""
@@ -63,7 +58,6 @@
     {
       "id": "tQpM-rOp8tg",
       "handle": "ToyGenieSurprises",
-      "title": "Toy Genie Surprises \u2014 Favorite 3",
       "thumbnail": "https://i.ytimg.com/vi/tQpM-rOp8tg/hqdefault.jpg",
       "videoType": "full",
       "published": ""
@@ -71,7 +65,6 @@
     {
       "id": "kw8Q-vmQOVo",
       "handle": "TheFizzyShow",
-      "title": "Fizzy Toy Show \u2014 Favorite 1",
       "thumbnail": "https://i.ytimg.com/vi/kw8Q-vmQOVo/hqdefault.jpg",
       "videoType": "full",
       "published": ""
@@ -79,7 +72,6 @@
     {
       "id": "mC20R3dvmKc",
       "handle": "TheFizzyShow",
-      "title": "Fizzy Toy Show \u2014 Favorite 2",
       "thumbnail": "https://i.ytimg.com/vi/mC20R3dvmKc/hqdefault.jpg",
       "videoType": "full",
       "published": ""
@@ -87,7 +79,6 @@
     {
       "id": "IDxqIiAl7c0",
       "handle": "TheFizzyShow",
-      "title": "Fizzy Toy Show \u2014 Favorite 3",
       "thumbnail": "https://i.ytimg.com/vi/IDxqIiAl7c0/hqdefault.jpg",
       "videoType": "full",
       "published": ""
